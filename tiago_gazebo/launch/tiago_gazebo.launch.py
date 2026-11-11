@@ -85,6 +85,20 @@ def start_gazebo(context, *args, **kwargs):
     world_name = read_launch_argument('world_name', context)
     gzclient = read_launch_argument('gzclient', context)
     gazebo_version = read_launch_argument('gazebo_version', context)
+    is_public_sim = read_launch_argument('is_public_sim', context)
+    advanced_navigation = read_launch_argument('advanced_navigation', context)
+    docking = read_launch_argument('docking', context)
+
+    if advanced_navigation == 'True' and is_public_sim == 'True':
+        raise RuntimeError(
+            "Advanced navigation is not supported in public simulation. "
+            "Please set advanced_navigation to False."
+        )
+    if docking == 'True' and is_public_sim == 'True':
+        raise RuntimeError(
+            "Docking is not supported in public simulation. "
+            "Please set docking to False."
+        )
 
     packages = ['tiago_description', 'pmb2_description',
                 'pal_hey5_description', 'pal_gripper_description',
