@@ -37,6 +37,40 @@
   gz_type_name: "gz.msgs.LaserScan"
   direction: GZ_TO_ROS
 
+# omni_base only: front and rear lasers
+- ros_topic_name: "scan_front_raw"
+  gz_topic_name: "/scan_front_raw"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "scan_rear_raw"
+  gz_topic_name: "/scan_rear_raw"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan"
+  direction: GZ_TO_ROS
+
+# omni_base only for public sim: odometry and odom -> base_footprint tf,
+# published by the OdometryPublisher plugin of omni_base_description
+- ros_topic_name: "mobile_base_controller/odom"
+  gz_topic_name: "odom"
+  ros_type_name: "nav_msgs/msg/Odometry"
+  gz_type_name: "gz.msgs.Odometry"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "tf"
+  gz_topic_name: "odom_tf"
+  ros_type_name: "tf2_msgs/msg/TFMessage"
+  gz_type_name: "gz.msgs.Pose_V"
+  direction: GZ_TO_ROS
+
+# omni_base only for public sim: applied by the VelocityControl plugin of omni_base_description
+- ros_topic_name: "mobile_base_controller/cmd_vel_unstamped"
+  gz_topic_name: "mobile_base_controller/cmd_vel_unstamped"
+  ros_type_name: "geometry_msgs/msg/Twist"
+  gz_type_name: "gz.msgs.Twist"
+  direction: ROS_TO_GZ
+
 - ros_topic_name: "/head_front_camera/camera_info"
   gz_topic_name: "/head_front_camera/camera_info"
   ros_type_name: "sensor_msgs/msg/CameraInfo"
