@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.4.0)
+cmake_minimum_required(VERSION 3.10.0)
 project(tiago_gazebo)
 
 find_package(ament_cmake_auto REQUIRED)
