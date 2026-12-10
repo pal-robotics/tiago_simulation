@@ -2,8 +2,8 @@
 Changelog for package tiago_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+4.13.1 (2026-12-10)
+-------------------
 * bridge topics to new gazebo for using navigation
 * runetime error if using advenced_nav and docking in the public sim
 * add missing dependency for using navigation:=True
