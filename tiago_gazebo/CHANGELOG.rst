@@ -2,6 +2,15 @@
 Changelog for package tiago_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* bridge topics to new gazebo for using navigation
+* runetime error if using advenced_nav and docking in the public sim
+* add missing dependency for using navigation:=True
+* Bump cmake_minimum_required to 3.10
+* Add missing dependency ros_gz_sim
+* Contributors: Mathias Lüdtke, Noel Jimenez, francescodorazio
+
 4.13.0 (2026-08-24)
 -------------------
 * added pal_configuration_manager
